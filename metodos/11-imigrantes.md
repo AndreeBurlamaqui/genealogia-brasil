@@ -148,6 +148,8 @@ O índice foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: tr
 
 **Vai baixar as fotos do Digitarq?** Vá devagar e baixe só o que for usar. Depois de várias imagens seguidas, o site respondeu erro 429, que quer dizer pedidos demais. Vai pôr a foto num site da família? Veja a licença: nas do Arquivo Distrital do Porto que foram usadas, era a CC BY-SA 4.0, que pede o crédito ao arquivo. Visto em dezembro de 2026. Não sabemos quantas fotos disparam o erro, nem quanto ele dura. Dica de [Takasss](https://github.com/Takasss), na issue [401](https://github.com/jotage0410/genealogia-brasil/issues/401).
 
+**Leia a margem até o fim.** O batismo português pode ter notas escritas décadas depois, com o casamento e a morte. Anote o número e o ano e abra esses livros. Exemplo inventado: o batismo de Bento Jatobá, de 1870, tem na margem o casamento em 1895 e a morte em 1948. *Engana:* margem vazia não quer dizer que a pessoa não casou nem morreu ali. Testado em 29/12/2026 em livros da Póvoa de Varzim, de 1863 a 1898: havia mortes de 1946 e 1959. No Brasil é parecido: veja o [caminho 115](01-caminhos.md).
+
 ### Portugal: buscar o batismo pelo sobrenome do pai
 Serve para achar o batismo sem folhear, quando o arquivo já fez uma ficha para cada criança. Vimos isso no Arquivo Distrital de Aveiro. Ajuda também quando o FamilySearch não mostra o livro da freguesia.
 
@@ -184,6 +186,18 @@ Testado em 28/12/2026 em um livro de uma freguesia de Portugal, do fim do sécul
 **O mesmo livro em dois arquivos.** Muitas freguesias têm livros num arquivo distrital (código `PT/AD...`) e outros na Torre do Tombo (código `PT/TT/PRQ/...`), com o mesmo final de código e anos diferentes. No Digitarq, busque a freguesia nos dois e junte os anos. Um livro só pode guardar mais de cem anos de casamentos, e o de batismos pode começar muito depois. Exemplo inventado: Vila do Cedro tem no arquivo distrital casamentos de 1706 a 1858 num livro de 448 imagens, e batismos só de 1873 em diante; na Torre do Tombo, o mesmo final de código traz 1753 a 1911. *Engana* porque o site de um arquivo não avisa que o outro tem mais anos. Testado em 28/12/2026 em duas freguesias do Norte: nos casamentos dos anos 1660 já vinham os pais dos noivos. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
 
 **Olhe também os livros curtos e de data estranha da mesma paróquia.** O padre que veio depois pode ter lançado os batismos atrasados em outro livro. Em Águas Santas, na Maia, os batismos param em janeiro de 1830. Os que faltaram, de 1830 a 1834, estão num [livro de 50 fotos](https://digitarq.arquivos.pt/documentDetails/87efee76fe3a4f6b968ed916cda6cddd) que o catálogo data só de "1803-06-05" (`PT/ADPRT/PRQ/PMAI01/001/0009`). Leia inteiro, porque os anos estão misturados. Só entrou quem mandou refazer o registro, então não achar não prova nada. O livro foi lido inteiro em 28/12/2026. Dica de [moreiralud](https://github.com/moreiralud), na issue [121](https://github.com/jotage0410/genealogia-brasil/issues/121).
+
+### Portugal: Olivença, a vila que hoje é da Espanha
+Olivença foi de Portugal até 1801. No FamilySearch, os livros de igreja estão em **Portalegre, Portugal**, e não na Espanha. Serve para a família de militar português que veio para o Sul do Brasil e dizia ser do Alentejo.
+
+1. Na coleção "Portugal, Portalegre, Registros Paroquiais, 1532-1928", com conta grátis, siga Portalegre, **Olivença** e a freguesia.
+2. **Olhe as duas paróquias da vila.** Santa Maria do Castelo, a Matriz, tem batismos até 1797 e casamentos também. Santa Maria Madalena tem batismos até 1796 e casamentos até 1786. Irmãos podem estar um em cada.
+3. Na Matriz, os batismos de 1785 a 1790 (filme 005440818) e de 1790 a 1797 (005440819) têm busca de texto. Procure pelos nomes dos **avós**.
+4. Na Madalena, os batismos de 1792 a 1796 (005444454) não têm transcrição. Folheie pela margem, onde está o nome da criança: são 153 imagens.
+
+**Exemplo inventado:** o batismo de Rita Curió, de 1789, está na Matriz. O de Bento, irmão dela, de 1794, não está. Ele aparece na Madalena, com os mesmos quatro avós.
+
+**Quando engana:** a transcrição da Matriz erra muito, e a busca na Madalena dá zero até para nome que está no livro. Zero, ali, não prova nada. Testado em 29/12/2026: o livro da Matriz de 1790 a 1797 foi folheado de outubro de 1790 ao fim, e o da Madalena, em cerca de um terço. Os dois trazem os quatro avós, com a terra de cada um.
 
 ### Portugal: o registro de passaporte
 Serve quando você sabe o **concelho** de onde a pessoa saiu e quer os pais, a aldeia ou a família que veio junto. O registro pode trazer pais, terra, idade, ofício, altura, porto e os filhos.

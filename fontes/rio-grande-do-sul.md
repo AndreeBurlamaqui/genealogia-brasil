@@ -213,6 +213,17 @@ Exemplo inventado: o batismo de Rita Curió, de 1850, diz os quatro avós. Procu
 
 *Engana* porque o índice erra o lugar e o nome: um registro da Matriz estava como se fosse de Bananeiras, na Paraíba, e há primeiro nome trocado por outro parecido. Testado em 29/12/2026: dez batismos, de 1789 a 1880, lidos na imagem. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [228](https://github.com/jotage0410/genealogia-brasil/issues/228).
 
+### Rio Grande: livros do cartório que a busca por nome não alcança
+Serve para o casamento ou o nascimento no cartório de Rio Grande que não vem na busca do FamilySearch.
+
+1. Com conta grátis, abra o filme em Imagens. O [004092670](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=004092670) tem dez livros de casamentos, de 1900 a 1914. O [004092654](https://www.familysearch.org/pt/records/images/search-results?imageGroupNumbers=004092654) tem nascimentos, de 1890 a 1897.
+2. Abra o livro do ano e vá às **últimas imagens**. Alguns têm índice à mão, por letra do primeiro nome.
+3. Sem índice, folheie pela data.
+
+Exemplo inventado: Bento Jatobá casou por volta de 1910. No fim do livro daquele ano, a letra B dá a folha.
+
+*Engana* porque nem todo livro tem índice: vimos nos itens 8 e 9 dos casamentos e no item 3 (1892) dos nascimentos; os itens 1, 2 e 4 dos nascimentos não têm. O filme de nascimentos está catalogado na coleção do Rio de Janeiro e não tem transcrição, então a busca de texto dá zero para qualquer nome. Testado em 29/12/2026: só esses livros foram abertos.
+
 ### Três Forquilhas: livro luterano com cópia em português
 Serve para família alemã do Litoral Norte e para católico que casou com moça evangélica.
 
@@ -370,6 +381,8 @@ O processo pode ter o que a certidão não conta, como o batismo do noivo estran
 Exemplo inventado: Bento Jatobá casou em Rio Grande em 1910. Folheie o filme das letras A a L, de 1905 a 1920.
 
 *Engana* porque a busca pelo lugar deu zero, embora a ficha exista. Em 29/12/2026 só abrimos as listas e um filme, em que muitas folhas tinham cadeado. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [368](https://github.com/jotage0410/genealogia-brasil/issues/368).
+
+**Santa Maria:** em Imagens, o lugar ["Santa Maria da Boca do Monte"](https://www.familysearch.org/pt/records/images/search-results?place=10980636) tem habilitações de cerca de 1890 a 1942, em caixas. A coluna **Volume** diz a caixa e a letra, que é a do **sobrenome do noivo**. Abra a caixa em miniaturas e procure as capas, que trazem os nomes dos dois. Exemplo inventado: Bento Jatobá e Rita Curió estão na letra J. *Engana* porque dentro da caixa não há ordem de nome nem de data, e algumas imagens têm cadeado. Testado em 29/12/2026: em quatro capas, de duas caixas, a letra era a do sobrenome do noivo; em cinco caixas, a busca de texto por um sobrenome comum deu zero.
 
 ### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
 Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.
