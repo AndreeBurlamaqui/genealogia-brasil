@@ -115,7 +115,7 @@ Testado em 29/12/2026: um sobrenome italiano comum, com **Brasile** marcado, tro
 | Suíça | [Recenseamentos do Valais](#suíça-recenseamentos-do-valais-casa-por-casa), casa por casa, de 1829 a 1880. Grátis e sem cadastro |
 | Espanha | Registro civil da vila, de 1871 em diante, e o arquivo da diocese. [Passo a passo](#espanha-por-onde-começar). [E se a diocese não está no FamilySearch?](#espanha-a-diocese-não-está-no-familysearch) |
 | Argentina | [Buenos Aires](#argentina-italianos-que-passaram-por-buenos-aires-antes-de-são-paulo): italianos que passaram por lá antes de São Paulo |
-| Uruguai | [Fronteira com o Rio Grande do Sul](../fontes/rio-grande-do-sul.md#fronteira-com-o-uruguai-o-que-o-índice-não-cobre): o que o índice cobre e o que não cobre |
+| Uruguai | [Fronteira com o Rio Grande do Sul](../fontes/rio-grande-do-sul.md#fronteira-com-o-uruguai-o-que-o-índice-não-cobre): o que o índice cobre e o que não cobre. Século 20: [certidão, edital e aviso fúnebre](#uruguai-parente-do-século-20-que-o-índice-não-tem) |
 | Alemanha | [Renânia do Norte-Vestfália](#alemanha-renânia-do-norte-vestfália), registro civil com foto. [Hesse Renano](#alemanha-hesse-renano-da-aldeia-ao-livro-da-igreja), lista de imigrantes e livros de igreja. Mosela e Sarre: [listas de quem emigrou](#alemanha-mosela-e-sarre-listas-de-quem-emigrou). Para o resto, [comece pela religião da família](#alemanha-o-resto-do-país). Já estava no Brasil? [Matrícula no consulado](#alemanha-ele-se-inscreveu-no-consulado) |
 | Holanda | [Open Archives](#holanda-quem-morreu-no-porto-antes-de-embarcar): óbito de emigrante que morreu no porto. [Alemães anotados na fronteira](#holanda-alemães-anotados-na-fronteira-de-1823-a-1828), de 1823 a 1828 |
 | França | [FranceArchives](#frança-uma-busca-só-em-muitos-arquivos), uma busca por nome em muitos arquivos |
@@ -529,6 +529,24 @@ Muita família italiana casou e batizou os primeiros filhos em Buenos Aires, nos
 **Exemplo inventado:** o batismo de Ana Imbuia, em São Paulo, em 1895, diz que a mãe era "natural de Buenos Ayres". Em Buenos Aires está o casamento dos pais, de 1888, com os avós que ficaram na Itália.
 
 **Quando engana:** o índice argentino pode errar o ano (1888 lido como 1880): confira na imagem. O nome pode vir traduzido para o espanhol (Vincenzo vira Vicente). A consulta do Archivo não cobre antes de 1882. Usado em 28/12/2026 numa família italiana: o ano do índice estava errado, e a imagem corrigiu. Na mesma data, a página da consulta do Archivo abriu, mas o servidor da busca não respondeu, nem no navegador. Tente outro dia. Dica de [helommr](https://github.com/helommr), no [PR 165](https://github.com/jotage0410/genealogia-brasil/pull/165).
+
+### Uruguai: parente do século 20 que o índice não tem
+Serve para achar os pais, a data da morte ou a cidade de um uruguaio já falecido, quando o FamilySearch não ajuda. Comece pelo que é grátis.
+
+1. **Diário Oficial.** Na [busca de avisos do IMPO](https://www.impo.com.uy/cgi-bin/bases/consultaBasesBS.cgi?tipoServicio=3), em **Búsqueda aplicable a**, escolha **Avisos** e depois o tipo, ou **Todos**. Escreva o nome como frase, sem o segundo sobrenome. O `+` soma palavras, como sobrenome e cidade. **Ver Imagen del D.O.** abre a página do jornal. Há edital de casamento (idade, estado civil, profissão e endereço dos noivos), inventário, que lá é *sucesión*, chamado de juiz e retificação de certidão. Vimos avisos de 1979 a 2026, do país todo.
+2. **Avisos fúnebres.** O [Montevideo Portal](https://www.montevideo.com.uy/funebres/) busca por sobrenome e período, e dá a data da morte, o velório e o cemitério. Escolha as datas no calendário: o campo não aceita digitar.
+3. **Eleitores falecidos.** A [Corte Electoral](https://www.gub.uy/corte-electoral/cancelados-fallecimiento) publica, por departamento, a lista em PDF das credenciais canceladas por morte. O clique já baixa o arquivo.
+4. **Certidão.** Com a data exata, peça a de [nascimento](https://www.gub.uy/tramites/solicitud-partidas-nacimiento) ou a de [óbito](https://www.gub.uy/tramites/solicitud-partidas-defuncion). A busca é por cédula, ou por nomes, sobrenomes e data. O que foi inscrito de 2022 em diante é digital e grátis. Antes disso, eram 153 pesos no pedido comum e 612 no urgente, mais a taxa do pagamento. Falta um dado? O campo **Enviar una consulta**, no fim da página do trâmite, aceita pergunta grátis.
+
+**Exemplo inventado:** a família só sabe que Juan Jatoba morava em Montevidéu. A frase "juan jatoba", em Todos, traz o edital de casamento, com a idade dele, e anos depois a *sucesión*, com os dois sobrenomes. Com os sobrenomes e o ano, dá para perguntar pela certidão.
+
+**Quando engana:**
+- **Diário Oficial:** a busca leva uns 20 segundos, e a tela mostra o resultado anterior até acabar. A palavra também acha nome de escrivão. Edital não prova que o casamento aconteceu, e nem toda morte tem inventário.
+- **Avisos fúnebres:** o calendário aceita 2022, mas o aviso mais antigo que veio era de junho de 2026. Só há duas funerárias na lista.
+- **Eleitores:** a página mostra só a última leva, sem a data da morte, e vale o departamento da credencial, não o da morte.
+- **Certidão:** só o ano não basta. Cada busca tem teste de robô, que é com a pessoa. Sem resultado, o site passa sozinho para o pedido em papel, que é pago: é só fechar. A página não diz se manda para fora do Uruguai, nem se o óbito traz os pais.
+
+Testado em 29/12/2026: no Diário Oficial, buscas por frase e por palavras somadas, com dois avisos conferidos na imagem. Nos fúnebres, um sobrenome comum trouxe sete nomes. Na Corte Electoral, uma lista de 80 nomes lida inteira. No pedido de óbito, cinco buscas por nome e data, sem achar; nenhuma certidão foi comprada.
 
 ### França: registro civil da Córsega
 Serve quando o papel do Brasil diz "natural da França", mas o sobrenome soa italiano. A Córsega é uma ilha francesa de língua próxima do italiano, e muita família de lá parece italiana pelo nome.
