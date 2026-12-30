@@ -181,4 +181,4 @@ MyHeritage, Ancestry e Geneall têm árvores de outras famílias e alguns índic
 2. Ela abre a ficha e conta o que leu.
 3. O Claude procura o papel em outra fonte.
 
-Exemplo inventado: uma árvore no Geni diz os pais de Bento Jatobá. A pessoa lê os nomes, e o Claude procura o batismo no FamilySearch. *Engana* porque termos mudam: confira a data. Lidos em 29/12/2026; do MyHeritage, só as seções 3 e 5.
+Exemplo inventado: uma árvore no Geni diz os pais de Bento Jatobá. A pessoa lê os nomes, e o Claude procura o batismo no FamilySearch. *Engana* porque termos mudam: confira a data. Lidos em 29/12/2026; do MyHeritage, só as seções 3 e 5. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 565](https://github.com/jotage0410/genealogia-brasil/pull/565).
