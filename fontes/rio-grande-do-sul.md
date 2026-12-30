@@ -236,6 +236,20 @@ Exemplo inventado: o batismo de João Jatobá não está no Rio Grande do Sul. P
 
 *Engana* porque o título diz 1879 a 2020, e cada lugar tem só alguns anos. Não achar não quer dizer nada para quem nasceu em Cerro Largo ou Rivera. Lida a tabela em 28/12/2026; os livros de Cerro Largo, ninguém abriu. Dica de [mvpsaraiva](https://github.com/mvpsaraiva), na issue [127](https://github.com/jotage0410/genealogia-brasil/issues/127).
 
+### Montevidéu, 1816 a 1828: quem veio com a tropa portuguesa
+Serve para a família daqui que diz "natural de Montevidéu" ou "da Espanha" antes de 1830. Oficial e soldado português casaram lá nesses anos. O assento diz posto, terra e pais, e o batismo traz os quatro avós.
+
+Os livros são da Matriz de Montevidéu, hoje Catedral, no [catálogo do FamilySearch](https://www.familysearch.org/en/search/catalog/koha:961086), com conta grátis: batismos de 1816 a 1828 (filmes 007713375 e 007713376) e casamentos de março de 1805 a abril de 1819 (filme 007713382, item 12).
+
+1. No índice, ponha só o nome do **pai**, em espanhol, com as três primeiras letras do sobrenome e um asterisco. No lugar, ponha Uruguay. O sobrenome sai torto, e é o asterisco que acha.
+2. Repita com o sobrenome da mãe em espanhol: Cunha vira Acuña, Lopes vira López.
+3. Achou um batismo? Use os avós e os padrinhos para a busca seguinte.
+4. O casamento quase não está no índice. Abra o item 12 do filme e folheie: a margem traz o nome dos noivos, e um ano cabe em cerca de 15 imagens. Comece nove meses antes do primeiro filho e volte no tempo.
+
+Exemplo inventado: Bento Jatobá tem filhos no Rio Grande "com Rita da Cunha, de Montevidéu". Busque o pai como Benito Jat*, em Uruguay. Vem um batismo de 1819, com a mãe Rita de Acuña e os avós. O casamento está no livro, em 1818.
+
+*Engana* porque o índice é feito por computador e troca nomes: abra sempre a imagem. Às vezes ele chama a Catedral de "Unión". Testado em 29/12/2026 com um casal só: quatro batismos vieram pelo índice, e o casamento, folheando 19 imagens. A busca pelo sobrenome inteiro, em português, dava zero. Os casamentos depois de fevereiro de 1818 não foram folheados.
+
 ### Repertório Genealógico Sul-Riograndense: resumos de inventários antigos
 Serve para subir uma geração antes do registro civil e para saber de que ilha ou vila a pessoa veio.
 
