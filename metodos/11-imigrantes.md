@@ -546,7 +546,7 @@ Serve para achar os pais, a data da morte ou a cidade de um uruguaio já falecid
 - **Eleitores:** a página mostra só a última leva, sem a data da morte, e vale o departamento da credencial, não o da morte.
 - **Certidão:** só o ano não basta. Cada busca tem teste de robô, que é com a pessoa. Sem resultado, o site passa sozinho para o pedido em papel, que é pago: é só fechar. A página não diz se manda para fora do Uruguai, nem se o óbito traz os pais.
 
-Testado em 29/12/2026: no Diário Oficial, buscas por frase e por palavras somadas, com dois avisos conferidos na imagem. Nos fúnebres, um sobrenome comum trouxe sete nomes. Na Corte Electoral, uma lista de 80 nomes lida inteira. No pedido de óbito, cinco buscas por nome e data, sem achar; nenhuma certidão foi comprada.
+Testado em 29/12/2026: no Diário Oficial, buscas por frase e por palavras somadas, com dois avisos conferidos na imagem. Nos fúnebres, um sobrenome comum trouxe sete nomes. Na Corte Electoral, uma lista de 80 nomes lida inteira. No pedido de óbito, cinco buscas por nome e data, sem achar; nenhuma certidão foi comprada. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 563](https://github.com/jotage0410/genealogia-brasil/pull/563).
 
 ### França: registro civil da Córsega
 Serve quando o papel do Brasil diz "natural da França", mas o sobrenome soa italiano. A Córsega é uma ilha francesa de língua próxima do italiano, e muita família de lá parece italiana pelo nome.
