@@ -248,7 +248,7 @@ Os livros são da Matriz de Montevidéu, hoje Catedral, no [catálogo do FamilyS
 
 Exemplo inventado: Bento Jatobá tem filhos no Rio Grande "com Rita da Cunha, de Montevidéu". Busque o pai como Benito Jat*, em Uruguay. Vem um batismo de 1819, com a mãe Rita de Acuña e os avós. O casamento está no livro, em 1818.
 
-*Engana* porque o índice é feito por computador e troca nomes: abra sempre a imagem. Às vezes ele chama a Catedral de "Unión". Testado em 29/12/2026 com um casal só: quatro batismos vieram pelo índice, e o casamento, folheando 19 imagens. A busca pelo sobrenome inteiro, em português, dava zero. Os casamentos depois de fevereiro de 1818 não foram folheados.
+*Engana* porque o índice é feito por computador e troca nomes: abra sempre a imagem. Às vezes ele chama a Catedral de "Unión". Testado em 29/12/2026 com um casal só: quatro batismos vieram pelo índice, e o casamento, folheando 19 imagens. A busca pelo sobrenome inteiro, em português, dava zero. Os casamentos depois de fevereiro de 1818 não foram folheados. Dica de [AndreeBurlamaqui](https://github.com/AndreeBurlamaqui), no [PR 604](https://github.com/jotage0410/genealogia-brasil/pull/604).
 
 ### Repertório Genealógico Sul-Riograndense: resumos de inventários antigos
 Serve para subir uma geração antes do registro civil e para saber de que ilha ou vila a pessoa veio.
