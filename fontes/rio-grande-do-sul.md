@@ -382,7 +382,22 @@ Exemplo inventado: Bento Jatobá casou em Rio Grande em 1910. Folheie o filme da
 
 *Engana* porque a busca pelo lugar deu zero, embora a ficha exista. Em 29/12/2026 só abrimos as listas e um filme, em que muitas folhas tinham cadeado. Dica de [ju-bi0207](https://github.com/ju-bi0207), na issue [368](https://github.com/jotage0410/genealogia-brasil/issues/368).
 
-**Santa Maria:** em Imagens, o lugar ["Santa Maria da Boca do Monte"](https://www.familysearch.org/pt/records/images/search-results?place=10980636) tem habilitações de cerca de 1890 a 1942, em caixas. A coluna **Volume** diz a caixa e a letra, que é a do **sobrenome do noivo**. Abra a caixa em miniaturas e procure as capas, que trazem os nomes dos dois. Exemplo inventado: Bento Jatobá e Rita Curió estão na letra J. *Engana* porque dentro da caixa não há ordem de nome nem de data, e algumas imagens têm cadeado. Testado em 29/12/2026: em quatro capas, de duas caixas, a letra era a do sobrenome do noivo; em cinco caixas, a busca de texto por um sobrenome comum deu zero.
+**Santa Maria:** em Imagens, o lugar ["Santa Maria da Boca do Monte"](https://www.familysearch.org/pt/records/images/search-results?place=10980636) tem habilitações de cerca de 1890 a 1942, em caixas. Não há índice, nem ordem de nome ou de data.
+
+1. A coluna **Volume** diz a caixa e a letra, que é a do **sobrenome do noivo**. Exemplo inventado: Bento Jatobá e Rita Curió estão na letra J.
+2. **Conte as caixas em todas as páginas.** A lista mostra 50 linhas por vez, e Santa Maria tinha 104 resultados. Ponha `&page=2` e `&page=3` no fim do endereço. A letra P, por exemplo, tem nove caixas, e quatro só aparecem na página 2.
+3. Abra a caixa em miniaturas e diminua até caber 11 por linha. Procure pelo desenho da capa e abra só as da sua época:
+
+| Anos, mais ou menos | Como é a capa |
+|---|---|
+| 1892 a 1901 | Não tem: começa pelo pedido escrito à mão, com selo |
+| 1901 a 1908 | "Habilitação" à mão, no alto, e "Autuação" em letra gótica |
+| 1909 a 1917 | "Habilitação" impresso, grande, no meio, e "Contrahentes" ao lado dos nomes |
+| 1919 em diante | "Juizo da Provedoria e de Casamentos" |
+
+Exemplo inventado: para o casamento de Bento Jatobá, em 1912, bastam as capas com "Habilitação" impresso no meio, em vez das mil imagens da caixa.
+
+*Engana* porque os anos das capas são aproximados, e processo sem capa ou imagem com cadeado escapam. Em cinco caixas, a busca de texto por um sobrenome comum deu zero. E nem todo processo traz certidão de nascimento: às vezes a idade foi só jurada por testemunhas. Testado em 29/12/2026: seis caixas da letra P, cerca de 7.200 miniaturas; o processo procurado, de 1913, estava na sexta.
 
 ### Porto Alegre: qual livro de batismo abrir, 1844 a 1858
 Serve para não procurar a criança no livro errado, nem concluir que o livro não existe. A Matriz (Madre de Deus) e o Rosário tinham livros separados para crianças livres e para escravizadas, e o título no FamilySearch não avisa.
